@@ -1,0 +1,6 @@
+{
+  "name": "Past Simple & Irregular Verbs Practice",
+  "description": "An interactive practice tool for ESO students at Escola Pia Nostra Senyora to study and master the English Past Simple and irregular verbs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
